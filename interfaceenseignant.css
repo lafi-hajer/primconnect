@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navigateur {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    /* Centre les elements verticalement */
+    justify-content: space-between;
+    /*espace entre les elemnts :nom,menu,boutton*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    height: 100px;
+}
+
+
+.navigateur h3 {
+    color: blue;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.navigateur a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    margin-right: 20px;
+}
+
+.main-content {
+    margin-left: auto;
+    /* laisse la place pour la sidebar */
+    margin-top: auto;
+    /* laisse la place pour la barre de navigation en haut */
+    padding: 20px;
+}
+
+.tabs {
+    display: flex;
+    gap: 30px;
+    margin: 0 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.tab {
+    cursor: pointer;
+    padding-bottom: 10px;
+    background-color: #f2f4f7;
+    /* width: 100px;*/
+    height: 0px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.tab.active {
+    color: #2d74c4;
+    border-bottom: 2px solid #2d74c4;
+}
+
+.tab-content {
+    display: none;
+}
+
+/* afficher seulement actif */
+.tab-content.active {
+    display: block;
+}
+
+.carres1 {
+    margin: 0;
+    height: 40vh;
+    background-color: linear-gradient(to right, #dfe9f3, #c3d4e6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carre {
+    background-color: #f2f4f7;
+    width: 300px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+.carre h2 {
+    color: rgb(140, 140, 243);
+}
+
+.carre p {
+    color: rgb(104, 103, 103);
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f2f4f7;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tab1 {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f2f4f7;
+    border-radius: 8px;
+    overflow: hidden;
+}

@@ -1,0 +1,305 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: linear-gradient(to right, #70b7ff, #c3d4e6);
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+.sidebar p {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+.sidebar a:hover {
+    background-color: #84a6c7;
+}
+
+/*.navigateur {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    position: fixed;
+    top: 0;
+    left: 220px;
+    width: calc(100% - 220px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}*/
+
+.navigateur {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    /* Centre les elements verticalement */
+    justify-content: space-between;
+    /*espace entre les elemnts :nom,menu,boutton*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    height: 100px;
+}
+
+.navigateur h3 {
+    color: blue;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.navigateur a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    margin-right: 20px;
+}
+
+.main-content {
+    margin-left: auto;
+    /* laisse la place pour la sidebar */
+    margin-top: auto;
+    /* laisse la place pour la barre de navigation en haut */
+    padding: 20px;
+}
+
+.container {
+    margin-top: 40px;
+    width: 500px;
+    height: auto;
+    /* carré */
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    /* scroll si contenu long */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon {
+    background: #e7f0ff;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.timeline {
+    position: relative;
+    margin-left: 20px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background: #d1d5db;
+}
+
+/* Item */
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.dot {
+    position: absolute;
+    left: -2px;
+    width: 12px;
+    height: 12px;
+    background: #3b82f6;
+    border-radius: 50%;
+}
+
+/* Card */
+.card {
+    background: #eef3fb;
+    padding: 15px;
+    border-radius: 12px;
+    margin-left: 20px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.name {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.date {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.card p {
+    margin: 0;
+    color: #333;
+    line-height: 1.5;
+}
+
+.tabs {
+    display: flex;
+    gap: 30px;
+    margin: 0 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabs span {
+    cursor: pointer;
+    padding-bottom: 5px;
+}
+
+.tabs .active {
+    color: #2d74c4;
+    border-bottom: 2px solid #2d74c4;
+}
+
+/* Content */
+.content {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Remarque */
+.remarque {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.header-rem {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.name {
+    color: #2d74c4;
+    font-weight: bold;
+}
+
+.date {
+    color: gray;
+    font-size: 14px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    text-align: left;
+    padding: 15px;
+    padding-right: 30px;
+    /* 👈 espace à droite */
+    border-bottom: 1px solid #eee;
+}
+
+.table th {
+    color: #2d74c4;
+}
+
+.note {
+    color: #2d74c4;
+    font-weight: bold;
+}
+
+.devoir {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    padding-right: 30px;
+    /* 👈 IMPORTANT */
+    margin-bottom: 15px;
+}
+
+.devoir.urgent {
+    border: 1px solid red;
+}
+
+.devoir-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.badge {
+    background: #17a2b8;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.btn {
+    background: #2d74c4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.affaire {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    padding-right: 30px;
+    /* 👈 IMPORTANT */
+    margin-bottom: 15px;
+}
+
+.affaire-header {
+    display: flex;
+    justify-content: space-between;
+}

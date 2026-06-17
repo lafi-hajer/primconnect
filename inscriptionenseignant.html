@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inscriptionenseignant.css">
+    <style>
+        fieldset {
+            width: 500px;
+            /* largeur du cadre */
+            margin: 50px auto;
+            /* centre le cadre */
+            padding: 20px;
+            /* espace a l'interieur */
+            border: 2px solid gray;
+            /* bordure */
+            border-radius: 10px;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.85);
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <fieldset>
+        <form name="f">
+            <div class="title">
+                <h1><b>Inscription Enseignant</b></h1>
+                <p><b>Creez votre compte pour gerer votre classe</b></p>
+            </div>
+            <div class="coordonne">
+                <p>Prenom</p><br>
+                <input type="text" name="prenom" class="text"><br>
+                <p>Nom</p><br>
+                <input type="text" name="nom" class="text"><br>
+                <p>Email</p><br>
+                <input type="text" name="mail" class="text" onblur="verifmail()"><br>
+                <p>Telephone</p><br>
+                <input type="text" name="tel" class="text" oninput="VerifTel()"><br>
+            </div>
+            <input type="button" value="Continuer" class="button" onclick="rediriger()"><br>
+        </form>
+    </fieldset>
+    <script>
+        function rediriger() {
+            if (f.prenom.value == "") {
+                alert("remplir le champ!");
+            }
+            else if (f.nom.value == "") {
+                alert("remplir le champ!");
+            }
+            else if (f.mail.value == "") {
+                alert("remplir le champ!");
+            }
+            else if (f.tel.value == "") {
+                alert("remplir le champ!");
+            }
+            else {
+                window.location.href = 'interfaceenseignant.html'
+            }
+        }
+        function VerifTel() {
+            var num = f.tel.value;
+            if (isNaN(num)) {
+                alert("donnez un numero de telephone !");
+                f.tel.value = "";
+            }
+        }
+        function verifmail() {
+            var m = f.mail.value;
+            if (!m.endsWith("@gmail.com")) {
+                alert("donner un e-mail valide");
+                f.mail.value = "";
+            }
+        }
+    </script>
+</body>
+
+</html>

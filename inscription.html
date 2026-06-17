@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inscription.css">
+    <style>
+        fieldset {
+            width: 400px;
+            /* largeur du cadre */
+            margin: 50px auto;
+            /* centre le cadre */
+            padding: 20px;
+            /* espace a l'interieur */
+            border: 2px solid gray;
+            /* bordure */
+            border-radius: 10px;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.85);
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <fieldset>
+        <form name="f">
+            <IMG src="primconnect.png" class="logo">
+            <h3 class="title2">Espace Parents-Enseignants</h3>
+            <div class="mail">
+                Email<br>
+                <input type="email" class="saisie1" name="saisie1"><br>
+            </div>
+            <div class="password">
+                Mot de passe<br>
+                <input type="password" class="saisie2" name="saisie2"><br>
+            </div>
+            <div class="choix">
+                <input type="radio" class="radio" name="role" id="parent"
+                    value="interfaceenseignant.html"><b>Enseignant</b>
+                <input type="radio" class="radio" name="role" id="enseignant"
+                    value="interfaceparent1.html"><b>Parent</b><br>
+            </div>
+            <div class="inscription">
+                <input type="button" value="Se connecter" class="connecter" onclick="rediriger()"><br>
+                <!--<input type="button" value="Mot de passe oublie?" class="oublie"><br>-->
+            </div>
+        </form>
+    </fieldset>
+    <script>
+        function rediriger() {
+            const role = document.querySelector('input[name="role"]:checked');
+            if (f.saisie1.value == "") {
+                alert("remplir le champ!");
+            }
+            else if (f.saisie2.value == "") {
+                alert("remplir le champ!");
+            }
+            else if (role) {
+                window.location.href = role.value;
+            }
+            else {
+                alert("Veuillez choisir un rôle !");
+            }
+        }
+    </script>
+</body>
+
+</html>

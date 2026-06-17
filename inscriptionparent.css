@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #a6d8f7, #e9f5fc 70%);
+    height: 1000px;
+}
+
+.title h1 {
+    text-align: center;
+    color: blue;
+    text-shadow: 2px 2px 5px gray;
+}
+
+.title p {
+    text-align: center;
+    color: rgb(104, 103, 103);
+    text-shadow: 2px 2px 5px gray;
+}
+
+p {
+    color: black;
+    font-size: 20px;
+    text-shadow: 2px 2px 5px gray;
+}
+
+.text {
+    border-radius: 10px;
+    border-color: rgb(104, 103, 103);
+    height: 30px;
+    width: 250px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.button {
+    background-color: #2563eb;
+    /* bleu moderne */
+    width: 250px;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    /*nba3edha 3al zone de texte eli fougha*/
+    box-shadow: 4px 4px 10px gray;
+}
+
+.connecter {
+    font-size: 30px;
+}
+
+.lien-login {
+    display: block;
+    margin-top: 15px;
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.lien-login:hover {
+    color: #004999;
+    text-decoration: underline;
+}

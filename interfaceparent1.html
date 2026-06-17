@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="interfaceparent1.css">
+</head>
+
+<body>
+    <script src="interfaceparent1.js"></script>
+    <nav class="navigateur">
+        <h3>Tableau de bord</h3>
+        <div class="search-container">
+            <button onclick="openBox()">+</button>
+            <a href="#" onclick="deconnexion()">🔒</a>
+        </div>
+    </nav>
+    <!--<div class="ajout">
+        <a href="#">rejoindre un cours</a>
+    </div>-->
+    <div class="main-content ">
+        <div class="tabs">
+            <span class="tab active" onclick="showTab('Emploi du temps')">Emploi du temps</span>
+            <span class="tab" onclick="showTab('Emploi de devoirs', this)">Emploi de devoirs</span>
+            <span class="tab" onclick="showTab('Notes', this)">Notes</span>
+            <span class="tab" onclick="showTab('Remrque', this)">Remrque</span>
+            <span class="tab" onclick="showTab('Cours&devoirs(pdf)', this)">Cours&devoirs(pdf)</span>
+        </div>
+
+        <!-- CONTENUS -->
+
+        <div id="Emploi du temps" class="tab-content active">
+            <h3>Remarques</h3>
+            <p>Contenu remarques...</p>
+        </div>
+
+        <div id="Emploi de devoirs" class="tab-content">
+            <h3>Notes du trimestre</h3>
+            <p>Table des notes...</p>
+        </div>
+
+        <div id="Notes" class="tab-content">
+            <h3>Devoirs</h3>
+            <p>Liste des devoirs...</p>
+        </div>
+
+        <div id="Remrque" class="tab-content">
+            <h3>Affaires demandées</h3>
+            <p>Liste des affaires...</p>
+        </div>
+        <div id="Cours&devoirs(pdf)" class="tab-content">
+            <h3>Affaires demandées</h3>
+            <p>Liste des affaires...</p>
+        </div>
+    </div>
+    <div id="popup" class="popup">
+        <div class="box">
+            <h3>Entrer le code</h3>
+            <input type="text" id="code" placeholder="Code du cours">
+            <button onclick="verifierCode()">Valider</button>
+            <button onclick="closeBox()">Fermer</button>
+        </div>
+    </div>
+</body>
+
+</html>

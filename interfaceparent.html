@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="interfaceparent.css">
+
+</head>
+
+<body>
+    <nav class="navigateur">
+        <h3>Tableau de bord</h3>
+        <div class="search-container">
+            <input type="text" class="search-box" placeholder="Rechercher...">
+            <button class="search-button">🔍</button>
+            <a href="#">🔒</a>
+        </div>
+    </nav>
+    <div class="main-content ">
+        <!--<div class="container">
+            <div class="header">
+                <div class="title">
+                    <div class="icon">💬</div>
+                    <h2>Remarques récentes</h2>
+                </div>
+                <a href="#">Voir tout</a>
+            </div>
+            <div class="timeline-item">
+                <div class="dot"></div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="name">Mme Dubois</span>
+                        <span class="date">⏰ 18/02/2026</span>
+                    </div>
+                    <p>
+                        Lucas a fait d'excellents progrès en mathématiques ce trimestre.
+                        Continuez ainsi !
+                    </p>
+                </div>
+            </div>
+        </div>-->
+        <div class="tabs">
+            <span class="active">Remarques</span>
+            <span>Notes</span>
+            <span>Devoirs</span>
+            <span>Affaires</span>
+        </div>
+
+        <!-- Remarques -->
+        <div class="content">
+            <div class="remarque">
+                <div class="header-rem">
+                    <span class="name">Mme Dubois</span>
+                    <span class="date">18/02/2026</span>
+                </div>
+                <p>Lucas a fait d'excellents progrès en mathématiques ce trimestre. Continuez ainsi !</p>
+            </div>
+        </div>
+        <div class="remarque">
+            <div class="header-rem">
+                <span class="name">Mme Dubois</span>
+                <span class="date">15/02/2026</span>
+            </div>
+            <p>Lucas a eu un comportement exemplaire pendant la sortie scolaire.</p>
+        </div>
+        <!--notes-->
+        <h3>Notes du trimestre</h3>
+        <table class="table">
+            <tr>
+                <th>Matière</th>
+                <th>Note</th>
+                <th>Date</th>
+            </tr>
+            <tr>
+                <td>Mathématiques</td>
+                <td class="note">16/20</td>
+                <td>14/02/2026</td>
+            </tr>
+            <tr>
+                <td>Français</td>
+                <td class="note">14/20</td>
+                <td>12/02/2026</td>
+            </tr>
+        </table>
+        <!-- DEVOIRS -->
+        <h3>Devoirs</h3>
+
+        <div class="devoir urgent">
+            <div class="devoir-header">
+                <strong>Exercices de Mathématiques</strong>
+                <span class="badge">Urgent</span>
+            </div>
+            <p>Faire les exercices 5, 6 et 7 page 45</p>
+            <small>Date limite : 24/02/2026</small><br>
+            <button class="btn">Marquer comme fait</button>
+        </div>
+        <!-- AFFAIRES -->
+        <h3>Affaires demandées</h3>
+
+        <div class="affaire">
+            <div class="affaire-header">
+                <strong>Cahier grand format</strong>
+                <span>Demandé le 20/02/2026</span>
+            </div>
+            <p>Quantité : 2</p>
+        </div>
+    </div>
+</body>
+
+</html>
